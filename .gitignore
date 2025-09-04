@@ -1,15 +1,25 @@
-*.iml
+# Gradle
 .gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+build/
+!app/build
+
+#android
 local.properties
+*.iml
+.idea/
+*.hprof
+captures/
+.stackdump
+
+#Variables de entorno
+.env
+config.properties
+
+#archivos del sistema
+.DS_STORE
+Thumbs.db
+
+#logs y tmp
+*.log
+tmp/
+*.tmp
